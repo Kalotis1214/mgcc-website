@@ -42,11 +42,11 @@
 		"cssnano": "^7.1.9",
 		"decap-server": "^3.9.1",
 		"esbuild": "^0.28.1",
-		"glob": "^13.0.6",
+		"glob": "^13.0.7",
 		"less": "^4.6.7",
 		"netlify-plugin-cache": "^1.0.3",
 		"npm-run-all2": "^5.0.2",
 		"postcss": "^8.5.25",
-		"sharp": "^0.35.3"
+		"sharp": "^0.35.5"
 	}
 }
